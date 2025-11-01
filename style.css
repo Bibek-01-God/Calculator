@@ -1,0 +1,97 @@
+body {
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center;     /* Center vertically */
+    min-height: 100vh;       /* Full viewport height */
+    margin: 0;
+    background-color: #eaf4fc;
+}
+#Calculator {
+    height: 460px;
+    width: 350px;
+    background-color: rgb(134, 193, 245);
+    padding: 30px 20px 20px 20px;
+    border-radius: 3cap;
+    border-width: 40px;
+    border: 4px;
+    border-color: rgb(24, 33, 41);
+}
+
+#Display {
+    background-color: rgb(147, 151, 151);
+    border-radius: 1cap;
+    font-size: xx-large;
+    height: 70px;
+    width: 325px;
+}
+
+button {
+    background-color: rgb(29, 148, 163);
+    border-radius: 50%;
+    height: 60px;
+    width: 80px;
+    font-style: inherit;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-size: xx-large;
+}
+
+button:hover {
+    background-color: rgb(4, 80, 80);
+}
+
+.operator{
+    background-color: rgb(132, 171, 187);
+    border-radius: 50%;
+    height: 60px;
+    width: 80px;
+    font-style: inherit;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-size: xx-large;
+}
+.controller{
+    background-color: rgb(178, 230, 250);
+    border-radius: 50%;
+    height: 60px;
+    width: 80px;
+    font-style: inherit;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-size: xx-large;
+}
+/* === Responsive for Mobile === */
+@media (max-width:300px) {
+    #Calculator {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    #Display {
+        width: 100%;          /* Full width */
+        height: 60px;
+        font-size: clamp(1.2rem, 5vw, 2rem); /* Dynamic font size */
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    button {
+        height: 55px;
+        width: 60px;
+        font-size: clamp(1rem, 4vw, 1.5rem); /* Scale font */
+        margin: 3px;
+        border-radius: 40%;
+    }
+
+    .operator, .controller {
+        height: 55px;
+        width: 60px;
+        font-size: clamp(1rem, 4vw, 1.5rem);
+        margin: 3px;
+        border-radius: 40%;
+    }
+
+    #btn {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
